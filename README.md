@@ -19,11 +19,11 @@ A Geometry Dash mod for [Geode](https://geode-sdk.org) that works like auto deaf
 
 ## Installation
 
-1. Download `z3nle.automute.geode` from the [latest release](https://github.com/z3nlein/AutoDeafen-Geode-Mod-/releases/latest). It is ready to use, you do not have to build anything.
+1. Download `autodeafenplus.geode` from the [latest release](https://github.com/z3nlein/AutoDeafen-Geode-Mod-/releases/latest). It is ready to use, you do not have to build anything.
 2. Close Geometry Dash and put the file into `Geometry Dash\geode\mods`. In Steam you find the game folder with right click > Manage > Browse local files.
 3. Start the game and set your percentage in the settings of AutoDeafen+.
 
-To update, replace the file with the new one. Your settings are kept.
+To update, replace the file with the new one. Your settings are kept. If you still have an older file called `z3nle.automute.geode` in that folder, delete it, because it is the same mod.
 
 ### Discord setup
 
@@ -67,7 +67,7 @@ cmake -B build -G Ninja -DCMAKE_BUILD_TYPE=RelWithDebInfo
 cmake --build build
 ```
 
-The finished mod is `build\z3nle.automute.geode`.
+The finished mod is `build\z3nle.automute.geode`. The releases contain the same file under the name `autodeafenplus.geode`.
 
 If the compiler stops with error C3615 in `Geode/utils/file.hpp`, apply the small fix from this repository to your SDK and build again:
 
