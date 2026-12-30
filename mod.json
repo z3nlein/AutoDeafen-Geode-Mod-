@@ -3,8 +3,8 @@
     "gd": { "win": "2.2091" },
     "id": "z3nle.automute",
     "name": "AutoDeafen+",
-    "version": "1.2.1",
-    "developer": "z3nle",
+    "version": "1.2.2",
+    "developer": "z3nlein",
     "description": "Mutes all other programs once you reach a certain percentage.",
     "settings": {
         "enabled": {
